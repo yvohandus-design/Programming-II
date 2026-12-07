@@ -2,7 +2,7 @@
 
 ## Student Information
 
-- _Student Name:_ Christian Kyle Borres
+- _Student Name:_ Niel Yvoh Perez
 - _GitHub Username:_ https://github.com/yvohandus-design/Programming-II.git
 - _Course and Year Level:_ BS Information Technology — First Year
 - _Section:_ BSIT 1-B

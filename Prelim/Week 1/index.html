@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Student Academic Dashboard for Programming II">
+  <title>Student Academic Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#dashboard" aria-label="Student Academic Dashboard home">
+        <span class="brand-mark">S</span>
+        <span>Student<span class="brand-light">Space</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#dashboard">Dashboard</a>
+        <a href="#subjects">Subjects</a>
+        <a href="#schedule">Class Schedule</a>
+        <a href="#announcements">Announcements</a>
+      </nav>
+      <a class="profile-chip" href="#student-info">
+        <span class="avatar">AR</span>
+        <span>Niel Yvoh Perez</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="welcome-row" id="dashboard">
+      <div>
+        <p class="eyebrow">STUDENT PORTAL / ACADEMIC YEAR 2026–2027</p>
+        <h1>Academic Dashboard</h1>
+        <p class="muted">Welcome back, Yvoh! Here is your academic progress at a glance.</p>
+      </div>
+      <div class="semester-tag">2nd Semester <span>●</span></div>
+    </section>
+
+    <section class="student-panel panel" id="student-info">
+      <div class="student-heading">
+        <div class="large-avatar">AR</div>
+        <div>
+          <p class="eyebrow">STUDENT PROFILE</p>
+          <h2>Niel Yvoh Perez</h2>
+          <p class="muted">Bachelor of Science in Information Technology</p>
+        </div>
+      </div>
+      <div class="student-details">
+        <div><span>Course</span><strong>BSIT</strong></div>
+        <div><span>Year Level</span><strong>1st Year</strong></div>
+        <div><span>Section</span><strong>BSIT-1B</strong></div>
+        <div><span>Academic Year</span><strong>2026–2027</strong></div>
+        <div><span>Semester</span><strong>1st Semester</strong></div>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="overview-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">YOUR PROGRESS</p>
+          <h2 id="overview-title">Academic Overview</h2>
+        </div>
+        <span class="subtle-label">Semester summary</span>
+      </div>
+      <div class="summary-grid">
+        <article class="summary-card">
+          <div class="card-icon purple">▤</div>
+          <p>Total Enrolled Subjects</p>
+          <strong>6</strong>
+          <span class="card-note">This semester</span>
+        </article>
+        <article class="summary-card">
+          <div class="card-icon blue">◫</div>
+          <p>Total Academic Units</p>
+          <strong>18</strong>
+          <span class="card-note">Enrolled units</span>
+        </article>
+        <article class="summary-card">
+          <div class="card-icon orange">◷</div>
+          <p>Pending Activities</p>
+          <strong>2</strong>
+          <span class="card-note">Needs attention</span>
+        </article>
+        <article class="summary-card">
+          <div class="card-icon green">✓</div>
+          <p>Completed Activities</p>
+          <strong>8</strong>
+          <span class="card-note">Good progress</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-block panel table-panel" id="subjects">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">SEMESTER LOAD</p>
+          <h2>Enrolled Subjects</h2>
+        </div>
+        <span class="subtle-label">6 subjects</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Subject Code</th>
+              <th>Subject Description</th>
+              <th>Instructor</th>
+              <th>Units</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><span class="code-pill">PROG 2</span></td><td>Programming II</td><td>Mr. Jetro Almodal</td><td>3</td></tr>
+            <tr><td><span class="code-pill">MATH 2</span></td><td>Mathematics in the Modern World</td><td>Mr. Jay Gumenta</td><td>3</td></tr>
+            <tr><td><span class="code-pill">GE 3</span></td><td>Readings in Philippine History</td><td>Ms. Janelle Asoy</td><td>3</td></tr>
+            <tr><td><span class="code-pill">GE 4</span></td><td>Purposive Communication</td><td>Ms. Alexandra Nicole Reluya</td><td>3</td></tr>
+            <tr><td><span class="code-pill">PATHFIT 2</span></td><td>Physical Activities Towards Health and Fitness</td><td>Ms. chemberly Abellera</td><td>3</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-block panel table-panel" id="schedule">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">WEEKLY PLAN</p>
+          <h2>Class Schedule</h2>
+        </div>
+        <span class="subtle-label">Sample schedule</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Day</th><th>Subject</th><th>Time</th><th>Room</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Monday</td><td>Programming II</td><td>10:30 – 12:00 PM</td><td>COMLAB</td></tr>
+            <tr><td>Tuesday</td><td>Mathematics in the Modern World</td><td>9:00 AM – 10:30 AM</td><td>Room 204</td></tr>
+            <tr><td>Thursday</td><td>Purposive Communication</td><td>10:00 AM – 11:30 AM</td><td>Room 203</td></tr>
+            <tr><td>Friday</td><td>Readings in Philippine History</td><td>8:00 AM – 9:30 AM</td><td>Room 205</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="content-grid">
+      <section class="panel section-block" id="announcements">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">LATEST UPDATES</p>
+            <h2>Announcements</h2>
+          </div>
+        </div>
+        <div class="announcement-list">
+          <article class="announcement">
+            <span class="announcement-dot purple-dot"></span>
+            <div><h3>Upcoming Preliminary Examination</h3><p>Review the topics discussed in class and check the examination schedule.</p><small>Academic Notice</small></div>
+          </article>
+          <article class="announcement">
+            <span class="announcement-dot blue-dot"></span>
+            <div><h3>Laboratory Activity Submission</h3><p>Submit your Programming II laboratory activity through the required platform.</p><small>Programming II</small></div>
+          </article>
+          <article class="announcement">
+            <span class="announcement-dot orange-dot"></span>
+            <div><h3>Class Schedule Update</h3><p>Always check your class group for any changes to room assignments.</p><small>Class Advisory</small></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel section-block">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">STAY ON TRACK</p>
+            <h2>Academic Task Reminders</h2>
+          </div>
+        </div>
+        <div class="task-list">
+          <div class="task-item"><div><h3>Programming II Activity</h3><p>HTML dashboard source code</p></div><span class="status pending">Pending</span></div>
+          <div class="task-item"><div><h3>Mathematics Assignment</h3><p>Practice exercises</p></div><span class="status completed">Completed</span></div>
+          <div class="task-item"><div><h3>Reading Assignment</h3><p>Chapter reading and reflection</p></div><span class="status pending">Pending</span></div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div><strong>StudentSpace</strong><p>Programming II · Academic Year 2026–2027</p></div>
+      <p>Developed by <strong>Niel Yvoh A. Perez</strong></p>
+    </div>
+  </footer>
+</body>
+</html>
